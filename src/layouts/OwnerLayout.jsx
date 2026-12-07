@@ -1,63 +1,36 @@
-import { useState } from 'react';
-import { Link, NavLink, Outlet } from 'react-router-dom';
+import { Outlet, NavLink } from 'react-router-dom';
 import { useOwnerLayoutData } from '@/hooks/useOwnerLayoutData';
-import { APP_CONFIG } from '@/config/app.config';
-import { cn } from '@/lib/utils';
-import ApperIcon from '@/components/ApperIcon';
 import UserMenu from '@/components/UserMenu';
+import ApperIcon from '@/components/ApperIcon';
 import { ErrorBoundary } from '@/components/ui/error-boundary';
-
-/**
- * Placeholder owner shell — a plain top bar so the app is navigable before it is designed.
- * Overwrite it with the app's own shell (Platform Contract §12). Whatever the shape, keep
- * the parts: nav from useOwnerLayoutData(), UserMenu once, the page through <Outlet /> in
- * <main>. This is a layout route: it receives no `children` prop.
- */
 export default function OwnerLayout() {
-  const { user, logout, homeRoute, navItems, navGroups, initials, displayName, counts } = useOwnerLayoutData();
-  const grouped = navGroups.length ? navGroups : [{ label: null, items: navItems }];
-  const [navOpen, setNavOpen] = useState(false);
-
-  const nav = grouped.map((g, i) => (
-    <div key={g.label ?? `g-${i}`} className="flex flex-wrap items-center gap-1">
-      {g.label && <span className="px-2 text-xs uppercase tracking-wide text-muted-foreground">{g.label}</span>}
-      {g.items.map((item) => (
-        <NavLink
-          key={item.to}
-          to={item.to}
-          end={item.to === '/'}
-          onClick={() => setNavOpen(false)}
-          className={({ isActive }) => cn(
-            'flex items-center gap-2 rounded-md px-3 py-2 text-sm',
-            isActive ? 'bg-sidebar-accent text-sidebar-accent-foreground' : 'text-muted-foreground hover:bg-sidebar-accent/60 hover:text-foreground',
-          )}
-        >
-          <ApperIcon name={item.icon ?? 'Circle'} size={18} />
-          <span>{item.label}</span>
-          {counts[item.to] != null && <span className="text-xs text-muted-foreground">{counts[item.to]}</span>}
-        </NavLink>
-      ))}
-    </div>
-  ));
-
+  const { navItems, navGroups, displayName, initials } = useOwnerLayoutData();
   return (
-    <div className="min-h-svh bg-background text-foreground">
-      <header className="flex h-(--spacing-header) items-center gap-4 border-b border-border px-4">
-        <Link to={homeRoute} className="flex items-center gap-2 font-heading text-lg">
-          <ApperIcon name={APP_CONFIG.icon} size={20} /> {APP_CONFIG.name}
-        </Link>
-        <nav className="hidden items-center gap-1 md:flex">{nav}</nav>
-        <button type="button" className="md:hidden" aria-label="Toggle navigation" onClick={() => setNavOpen((o) => !o)}>
-          <ApperIcon name="Menu" size={22} />
-        </button>
-        <div className="ml-auto">
-          <UserMenu user={user} initials={initials} displayName={displayName} logout={logout} />
+    <div className="min-h-screen bg-background text-foreground lg:grid lg:grid-cols-[248px_minmax(0,1fr)]">
+      <aside className="flex min-h-screen flex-col border-r border-sidebar-border bg-sidebar">
+        <div className="flex h-20 items-center gap-3 border-b border-sidebar-border px-6">
+          <div className="brand-mark grid h-10 w-10 place-items-center rounded-md bg-primary text-lg font-bold text-primary-foreground">E</div>
+          <div><p className="brand-mark text-lg font-bold">EduControl</p><p className="text-[11px] uppercase tracking-[0.18em] text-muted-foreground">Gestión escolar</p></div>
         </div>
-      </header>
-      {navOpen && <nav className="flex flex-col gap-1 border-b border-border p-2 md:hidden">{nav}</nav>}
-      <main className="p-4 md:p-6">
-        <ErrorBoundary><Outlet /></ErrorBoundary>
-      </main>
+        <div className="px-4 py-6">
+          <p className="mb-3 px-3 text-[10px] font-semibold uppercase tracking-[0.2em] text-muted-foreground">Plataforma</p>
+          <nav className="space-y-1">
+            {(navGroups?.length ? navGroups.flatMap((group) => group.items ?? []) : navItems ?? []).map((item) => (
+              <NavLink key={item.path} to={item.path} end={item.path === '/'} className={({ isActive }) => `flex min-h-11 items-center gap-3 rounded-md px-3 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring ${isActive ? 'bg-primary text-primary-foreground' : 'text-sidebar-foreground hover:bg-sidebar-accent'}`}>
+                <ApperIcon name={item.icon || 'Circle'} size={17} /><span>{item.label}</span>
+              </NavLink>
+            ))}
+          </nav>
+        </div>
+        <div className="mt-auto border-t border-sidebar-border p-4">
+          <div className="mb-3 flex items-center gap-3 px-2">
+            <div className="grid h-9 w-9 place-items-center rounded-full bg-secondary text-xs font-semibold">{initials || 'EC'}</div>
+            <div className="min-w-0 flex-1"><p className="truncate text-sm font-semibold">{displayName || 'Usuario'}</p><p className="text-xs text-muted-foreground">Espacio institucional</p></div>
+          </div>
+          <UserMenu />
+        </div>
+      </aside>
+      <main className="min-w-0"><div className="mx-auto w-full max-w-[1500px] p-5 md:p-8"><ErrorBoundary><Outlet /></ErrorBoundary></div></main>
     </div>
   );
 }
