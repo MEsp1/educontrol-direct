@@ -1,63 +1,144 @@
 {
-    "_meta": {
-        "Name": {
-            "type": "Text",
-            "label": "Full Name",
-            "required": true
-        },
-        "Email": {
-            "type": "Email",
-            "label": "Email Address",
-            "required": true
-        },
-        "FirstName": {
-            "type": "Text",
-            "label": "First Name",
-            "required": true
-        },
-        "LastName": {
-            "type": "Text",
-            "label": "Last Name",
-            "required": true
-        },
-        "password": {
-            "type": "Password",
-            "label": "Password",
-            "required": true
-        },
-        "AvatarUrl": {
-            "type": "Text",
-            "label": "Avatar Url"
-        }
+  "_meta": {
+    "Name": {
+      "type": "Text"
     },
-    "records": [{
-            "Id": "a41c9d27-5e8f-4b06-9c3a-d7f218e64b90",
-            "userId": "a41c9d27-5e8f-4b06-9c3a-d7f218e64b90",
-            "companyId": "5c1d8e46-3b9a-4f27-8d64-0a2e7b91c5d3",
-            "Name": "Demo Admin",
-            "FirstName": "Demo",
-            "LastName": "Admin",
-            "Email": "admin@demo.app",
-            "password": "demo1234",
-            "AvatarUrl": null,
-            "IsOwner": true,
-            "accounts": [{
-                    "userId": "a41c9d27-5e8f-4b06-9c3a-d7f218e64b90",
-                    "companyId": "5c1d8e46-3b9a-4f27-8d64-0a2e7b91c5d3",
-                    "companyName": "Demo Team",
-                    "companyUserId": 1,
-                    "isOwner": true,
-                    "profile": {
-                        "id": 1,
-                        "name": "Admin_c"
-                    },
-                    "companyOwner": {
-                        "name": "Demo Admin",
-                        "avatarUrl": null,
-                        "email": "admin@demo.app"
-                    }
-                }
-            ]
+    "FirstName": {
+      "type": "Text"
+    },
+    "LastName": {
+      "type": "Text"
+    },
+    "Email": {
+      "type": "Email"
+    },
+    "password": {
+      "type": "Text"
+    },
+    "AvatarUrl": {
+      "type": "Text"
+    }
+  },
+  "records": [
+    {
+      "Id": "10000000-0000-4000-8000-000000000101",
+      "userId": "10000000-0000-4000-8000-000000000101",
+      "companyId": "10000000-0000-4000-8000-000000000999",
+      "Name": "Administrador Demo",
+      "FirstName": "Administrador",
+      "LastName": "Demo",
+      "Email": "admin@demo.app",
+      "password": "demo1234",
+      "AvatarUrl": null,
+      "IsOwner": true,
+      "accounts": [
+        {
+          "userId": "10000000-0000-4000-8000-000000000101",
+          "companyId": "10000000-0000-4000-8000-000000000999",
+          "companyName": "EduControl Demo",
+          "companyUserId": 1,
+          "isOwner": true,
+          "profile": {
+            "id": 1,
+            "name": "Admin_c"
+          },
+          "companyOwner": {
+            "name": "Administrador Demo",
+            "avatarUrl": null,
+            "email": "admin@demo.app"
+          }
         }
-    ]
+      ]
+    },
+    {
+      "Id": "10000000-0000-4000-8000-000000000102",
+      "userId": "10000000-0000-4000-8000-000000000102",
+      "companyId": "10000000-0000-4000-8000-000000000999",
+      "Name": "Docente Demo",
+      "FirstName": "Docente",
+      "LastName": "Demo",
+      "Email": "teacher@demo.app",
+      "password": "demo1234",
+      "AvatarUrl": null,
+      "IsOwner": false,
+      "accounts": [
+        {
+          "userId": "10000000-0000-4000-8000-000000000102",
+          "companyId": "10000000-0000-4000-8000-000000000999",
+          "companyName": "EduControl Demo",
+          "companyUserId": 2,
+          "isOwner": false,
+          "profile": {
+            "id": 2,
+            "name": "Teacher_c"
+          },
+          "companyOwner": {
+            "name": "Administrador Demo",
+            "avatarUrl": null,
+            "email": "admin@demo.app"
+          }
+        }
+      ]
+    },
+    {
+      "Id": "10000000-0000-4000-8000-000000000103",
+      "userId": "10000000-0000-4000-8000-000000000103",
+      "companyId": "10000000-0000-4000-8000-000000000999",
+      "Name": "Alumno Demo",
+      "FirstName": "Alumno",
+      "LastName": "Demo",
+      "Email": "student@demo.app",
+      "password": "demo1234",
+      "AvatarUrl": null,
+      "IsOwner": false,
+      "accounts": [
+        {
+          "userId": "10000000-0000-4000-8000-000000000103",
+          "companyId": "10000000-0000-4000-8000-000000000999",
+          "companyName": "EduControl Demo",
+          "companyUserId": 3,
+          "isOwner": false,
+          "profile": {
+            "id": 3,
+            "name": "Student_c"
+          },
+          "companyOwner": {
+            "name": "Administrador Demo",
+            "avatarUrl": null,
+            "email": "admin@demo.app"
+          }
+        }
+      ]
+    },
+    {
+      "Id": "10000000-0000-4000-8000-000000000104",
+      "userId": "10000000-0000-4000-8000-000000000104",
+      "companyId": "10000000-0000-4000-8000-000000000999",
+      "Name": "Control Escolar Demo",
+      "FirstName": "Control Escolar",
+      "LastName": "Demo",
+      "Email": "staff@demo.app",
+      "password": "demo1234",
+      "AvatarUrl": null,
+      "IsOwner": false,
+      "accounts": [
+        {
+          "userId": "10000000-0000-4000-8000-000000000104",
+          "companyId": "10000000-0000-4000-8000-000000000999",
+          "companyName": "EduControl Demo",
+          "companyUserId": 4,
+          "isOwner": false,
+          "profile": {
+            "id": 4,
+            "name": "Staff_c"
+          },
+          "companyOwner": {
+            "name": "Administrador Demo",
+            "avatarUrl": null,
+            "email": "admin@demo.app"
+          }
+        }
+      ]
+    }
+  ]
 }
