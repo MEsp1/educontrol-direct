@@ -1,0 +1,92 @@
+{
+  "_meta": {
+    "_table": {
+      "label": "Materia",
+      "plural": "Materias",
+      "icon": "BookOpen"
+    },
+    "Name": {
+      "type": "Text",
+      "label": "Nombre"
+    },
+    "code_c": {
+      "type": "Text",
+      "label": "Clave"
+    },
+    "semester_c": {
+      "type": "Number",
+      "label": "Cuatrimestre"
+    },
+    "credits_c": {
+      "type": "Number",
+      "label": "Créditos"
+    },
+    "status_c": {
+      "type": "Picklist",
+      "label": "Estado",
+      "values": "Activa,Inactiva"
+    }
+  },
+  "records": [
+    {
+      "Id": "20000000-0000-4000-8000-000000000022",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Transferencia de calor",
+      "code_c": "MEC-501",
+      "semester_c": 5,
+      "credits_c": 6,
+      "status_c": "Activa"
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000023",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Sistemas de transmisión",
+      "code_c": "MEC-502",
+      "semester_c": 5,
+      "credits_c": 6,
+      "status_c": "Activa"
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000024",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Termodinámica",
+      "code_c": "MEC-503",
+      "semester_c": 5,
+      "credits_c": 5,
+      "status_c": "Activa"
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000025",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Programación orientada a objetos",
+      "code_c": "DS-301",
+      "semester_c": 3,
+      "credits_c": 5,
+      "status_c": "Activa"
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000026",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Bases de datos",
+      "code_c": "DS-302",
+      "semester_c": 3,
+      "credits_c": 6,
+      "status_c": "Activa"
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000027",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Inglés VI",
+      "code_c": "ING-506",
+      "semester_c": 5,
+      "credits_c": 4,
+      "status_c": "Activa"
+    }
+  ]
+}

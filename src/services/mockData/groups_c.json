@@ -1,0 +1,92 @@
+{
+  "_meta": {
+    "_table": {
+      "label": "Grupo",
+      "plural": "Grupos",
+      "icon": "PanelsTopLeft"
+    },
+    "Name": {
+      "type": "Text",
+      "label": "Nombre"
+    },
+    "gradeLevel_c": {
+      "type": "Text",
+      "label": "Carrera"
+    },
+    "shift_c": {
+      "type": "Picklist",
+      "label": "Turno",
+      "values": "Matutino,Vespertino,Mixto"
+    },
+    "schoolYear_c": {
+      "type": "Text",
+      "label": "Ciclo escolar"
+    },
+    "capacity_c": {
+      "type": "Number",
+      "label": "Capacidad"
+    },
+    "status_c": {
+      "type": "Picklist",
+      "label": "Estado",
+      "values": "Activo,Inactivo,Cerrado"
+    }
+  },
+  "records": [
+    {
+      "Id": "20000000-0000-4000-8000-000000000017",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "3A - Mecánica Automotriz",
+      "gradeLevel_c": "Ingeniería Mecánica",
+      "shift_c": "Matutino",
+      "schoolYear_c": "2026-2027",
+      "capacity_c": 30,
+      "status_c": "Activo"
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000018",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "3B - Mecánica Automotriz",
+      "gradeLevel_c": "Ingeniería Mecánica",
+      "shift_c": "Vespertino",
+      "schoolYear_c": "2026-2027",
+      "capacity_c": 28,
+      "status_c": "Activo"
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000019",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "5A - Desarrollo de Software",
+      "gradeLevel_c": "Desarrollo de Software",
+      "shift_c": "Matutino",
+      "schoolYear_c": "2026-2027",
+      "capacity_c": 32,
+      "status_c": "Activo"
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000020",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "1A - Mecatrónica",
+      "gradeLevel_c": "Mecatrónica",
+      "shift_c": "Matutino",
+      "schoolYear_c": "2026-2027",
+      "capacity_c": 30,
+      "status_c": "Activo"
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000021",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "7A - Energías Renovables",
+      "gradeLevel_c": "Energías Renovables",
+      "shift_c": "Vespertino",
+      "schoolYear_c": "2026-2027",
+      "capacity_c": 25,
+      "status_c": "Activo"
+    }
+  ]
+}

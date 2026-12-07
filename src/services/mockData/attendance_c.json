@@ -1,0 +1,137 @@
+{
+  "_meta": {
+    "_table": {
+      "label": "Asistencia",
+      "plural": "Asistencias",
+      "icon": "ClipboardCheck"
+    },
+    "Name": {
+      "type": "Text",
+      "label": "Referencia"
+    },
+    "student_c": {
+      "type": "Lookup",
+      "label": "Alumno",
+      "lookup": "students_c"
+    },
+    "group_c": {
+      "type": "Lookup",
+      "label": "Grupo",
+      "lookup": "groups_c"
+    },
+    "date_c": {
+      "type": "Date",
+      "label": "Fecha"
+    },
+    "status_c": {
+      "type": "Picklist",
+      "label": "Estado",
+      "values": "Presente,Retardo,Falta,Justificada"
+    },
+    "notes_c": {
+      "type": "Text",
+      "label": "Observaciones"
+    }
+  },
+  "records": [
+    {
+      "Id": "20000000-0000-4000-8000-000000000028",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Lista 3A - Transferencia de calor",
+      "student_c": null,
+      "group_c": null,
+      "date_c": "2026-12-01",
+      "status_c": "Presente",
+      "notes_c": ""
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000029",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Lista 3A - Transferencia de calor",
+      "student_c": null,
+      "group_c": null,
+      "date_c": "2026-12-01",
+      "status_c": "Presente",
+      "notes_c": ""
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000030",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Lista 3A - Transferencia de calor",
+      "student_c": null,
+      "group_c": null,
+      "date_c": "2026-12-01",
+      "status_c": "Retardo",
+      "notes_c": "Llegó tarde"
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000031",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Lista 3A - Transferencia de calor",
+      "student_c": null,
+      "group_c": null,
+      "date_c": "2026-12-01",
+      "status_c": "Falta",
+      "notes_c": ""
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000032",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Lista 3A - Termodinámica",
+      "student_c": null,
+      "group_c": null,
+      "date_c": "2026-12-02",
+      "status_c": "Presente",
+      "notes_c": ""
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000033",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Lista 3A - Termodinámica",
+      "student_c": null,
+      "group_c": null,
+      "date_c": "2026-12-02",
+      "status_c": "Justificada",
+      "notes_c": "Justificante recibido"
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000034",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Lista 5A - Bases de datos",
+      "student_c": null,
+      "group_c": null,
+      "date_c": "2026-12-03",
+      "status_c": "Presente",
+      "notes_c": ""
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000035",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Lista 5A - Bases de datos",
+      "student_c": null,
+      "group_c": null,
+      "date_c": "2026-12-03",
+      "status_c": "Retardo",
+      "notes_c": ""
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000036",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Lista 5A - Programación",
+      "student_c": null,
+      "group_c": null,
+      "date_c": "2026-12-04",
+      "status_c": "Presente",
+      "notes_c": ""
+    }
+  ]
+}

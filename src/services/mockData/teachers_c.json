@@ -1,0 +1,124 @@
+{
+  "_meta": {
+    "_table": {
+      "label": "Docente",
+      "plural": "Docentes",
+      "icon": "Users"
+    },
+    "Name": {
+      "type": "Text",
+      "label": "Nombre completo"
+    },
+    "employeeId_c": {
+      "type": "Text",
+      "label": "Número de empleado"
+    },
+    "email_c": {
+      "type": "Email",
+      "label": "Correo"
+    },
+    "phone_c": {
+      "type": "Text",
+      "label": "Teléfono"
+    },
+    "specialty_c": {
+      "type": "Text",
+      "label": "Especialidad"
+    },
+    "status_c": {
+      "type": "Picklist",
+      "label": "Estado",
+      "values": "Activo,Inactivo"
+    }
+  },
+  "records": [
+    {
+      "Id": "20000000-0000-4000-8000-000000000009",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Laura Sánchez",
+      "employeeId_c": "DOC-001",
+      "email_c": "laura@demo.edu.mx",
+      "phone_c": "7712001001",
+      "specialty_c": "Matemáticas",
+      "status_c": "Activo"
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000010",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Roberto Gómez",
+      "employeeId_c": "DOC-002",
+      "email_c": "roberto@demo.edu.mx",
+      "phone_c": "7712001002",
+      "specialty_c": "Mecánica",
+      "status_c": "Activo"
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000011",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Patricia Morales",
+      "employeeId_c": "DOC-003",
+      "email_c": "patricia@demo.edu.mx",
+      "phone_c": "7712001003",
+      "specialty_c": "Física",
+      "status_c": "Activo"
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000012",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Daniel Herrera",
+      "employeeId_c": "DOC-004",
+      "email_c": "daniel@demo.edu.mx",
+      "phone_c": "7712001004",
+      "specialty_c": "Programación",
+      "status_c": "Activo"
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000013",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Gabriela Ruiz",
+      "employeeId_c": "DOC-005",
+      "email_c": "gabriela@demo.edu.mx",
+      "phone_c": "7712001005",
+      "specialty_c": "Administración",
+      "status_c": "Inactivo"
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000014",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Miguel Torres",
+      "employeeId_c": "DOC-006",
+      "email_c": "miguel@demo.edu.mx",
+      "phone_c": "7712001006",
+      "specialty_c": "Transferencia de calor",
+      "status_c": "Activo"
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000015",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Silvia Cruz",
+      "employeeId_c": "DOC-007",
+      "email_c": "silvia@demo.edu.mx",
+      "phone_c": "7712001007",
+      "specialty_c": "Inglés",
+      "status_c": "Activo"
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000016",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Eduardo Díaz",
+      "employeeId_c": "DOC-008",
+      "email_c": "eduardo@demo.edu.mx",
+      "phone_c": "7712001008",
+      "specialty_c": "Electricidad",
+      "status_c": "Activo"
+    }
+  ]
+}

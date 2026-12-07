@@ -1,0 +1,138 @@
+{
+  "_meta": {
+    "_table": {
+      "label": "Alumno",
+      "plural": "Alumnos",
+      "icon": "GraduationCap"
+    },
+    "Name": {
+      "type": "Text",
+      "label": "Nombre completo",
+      "required": true
+    },
+    "studentId_c": {
+      "type": "Text",
+      "label": "Matrícula"
+    },
+    "email_c": {
+      "type": "Email",
+      "label": "Correo"
+    },
+    "phone_c": {
+      "type": "Text",
+      "label": "Teléfono"
+    },
+    "group_c": {
+      "type": "Lookup",
+      "label": "Grupo",
+      "lookup": "groups_c"
+    },
+    "status_c": {
+      "type": "Picklist",
+      "label": "Estado",
+      "values": "Activo,Baja,Egresado"
+    },
+    "enrollmentDate_c": {
+      "type": "Date",
+      "label": "Fecha de inscripción"
+    }
+  },
+  "records": [
+    {
+      "Id": "20000000-0000-4000-8000-000000000001",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Andrea López Hernández",
+      "studentId_c": "UTT-001",
+      "email_c": "andrea@demo.edu.mx",
+      "phone_c": "7711001001",
+      "group_c": null,
+      "status_c": "Activo",
+      "enrollmentDate_c": "2026-08-10"
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000002",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Carlos Méndez Ruiz",
+      "studentId_c": "UTT-002",
+      "email_c": "carlos@demo.edu.mx",
+      "phone_c": "7711001002",
+      "group_c": null,
+      "status_c": "Activo",
+      "enrollmentDate_c": "2026-08-10"
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000003",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Fernanda Cruz Soto",
+      "studentId_c": "UTT-003",
+      "email_c": "fernanda@demo.edu.mx",
+      "phone_c": "7711001003",
+      "group_c": null,
+      "status_c": "Activo",
+      "enrollmentDate_c": "2026-08-11"
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000004",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Diego Ramírez Pérez",
+      "studentId_c": "UTT-004",
+      "email_c": "diego@demo.edu.mx",
+      "phone_c": "7711001004",
+      "group_c": null,
+      "status_c": "Activo",
+      "enrollmentDate_c": "2026-08-11"
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000005",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Valeria Torres García",
+      "studentId_c": "UTT-005",
+      "email_c": "valeria@demo.edu.mx",
+      "phone_c": "7711001005",
+      "group_c": null,
+      "status_c": "Activo",
+      "enrollmentDate_c": "2026-08-12"
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000006",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "José Manuel Ríos",
+      "studentId_c": "UTT-006",
+      "email_c": "jose@demo.edu.mx",
+      "phone_c": "7711001006",
+      "group_c": null,
+      "status_c": "Baja",
+      "enrollmentDate_c": "2026-08-12"
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000007",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Mariana Flores Castillo",
+      "studentId_c": "UTT-007",
+      "email_c": "mariana@demo.edu.mx",
+      "phone_c": "7711001007",
+      "group_c": null,
+      "status_c": "Activo",
+      "enrollmentDate_c": "2026-08-13"
+    },
+    {
+      "Id": "20000000-0000-4000-8000-000000000008",
+      "CreatedOn": "2026-12-07T12:00:00.000Z",
+      "ModifiedOn": "2026-12-07T12:00:00.000Z",
+      "Name": "Emiliano Vargas Soto",
+      "studentId_c": "UTT-008",
+      "email_c": "emiliano@demo.edu.mx",
+      "phone_c": "7711001008",
+      "group_c": null,
+      "status_c": "Activo",
+      "enrollmentDate_c": "2026-08-13"
+    }
+  ]
+}
