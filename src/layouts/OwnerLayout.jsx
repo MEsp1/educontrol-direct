@@ -57,7 +57,7 @@ export default function OwnerLayout() {
                 onClick={() => setMobileOpen(false)}
                 className={({ isActive }) => `group flex min-h-11 items-center gap-3 rounded-xl px-3 text-[13px] font-medium transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 ${collapsed ? 'justify-center px-0' : ''} ${isActive ? 'bg-blue-50 text-blue-700 dark:bg-blue-950/50 dark:text-blue-300' : 'text-slate-500 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-white'}`}>
                 <Icon size={18} strokeWidth={1.8} className="shrink-0" />
-                {!collapsed && <><span className="flex-1 truncate">{item.label === 'Grupos' ? 'Grupos y materias' : item.label}</span>{item.count && <span className="rounded-md bg-white px-1.5 py-0.5 text-[10px] text-slate-500 shadow-sm dark:bg-slate-700">{item.count}</span>}</>}
+                {!collapsed && <><span className="flex-1 truncate">{item.label}</span>{item.count && <span className="rounded-md bg-white px-1.5 py-0.5 text-[10px] text-slate-500 shadow-sm dark:bg-slate-700">{item.count}</span>}</>}
               </NavLink>
             );
           })}
