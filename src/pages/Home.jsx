@@ -72,6 +72,7 @@ export default function Home() {
   const attendanceRows = attendance ?? [];
   const gradeRows = grades ?? [];
   const activeStudents = studentRows.filter((item) => String(item.status_c ?? '').toLowerCase() !== 'baja').length;
+  const today = new Date();
   const attendanceRate = attendanceRows.length
     ? Math.round((attendanceRows.filter((item) => isAttendancePresent(item.status_c)).length / attendanceRows.length) * 100)
     : null;
@@ -112,7 +113,6 @@ export default function Home() {
     { label: 'Grupos activos', value: loading ? '—' : activeGroups.toLocaleString('es-MX'), detail: 'Grupos en operación', icon: Layers3, tone: 'bg-amber-50 text-amber-700 dark:bg-amber-950/40 dark:text-amber-300' },
   ];
 
-  const today = new Date();
   const greeting = today.getHours() < 12 ? 'Buenos días' : today.getHours() < 19 ? 'Buenas tardes' : 'Buenas noches';
 
   return (
