@@ -93,3 +93,43 @@
 ::-webkit-scrollbar-track { background: var(--muted); }
 ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 9999px; }
 ::-webkit-scrollbar-thumb:hover { background: var(--ring); }
+
+@layer components {
+  main .border-border.bg-card,
+  main .overflow-hidden.border-border.bg-card {
+    @apply rounded-2xl shadow-sm;
+  }
+  main input:not([type="checkbox"]):not([type="radio"]),
+  main select,
+  main textarea {
+    @apply rounded-lg;
+  }
+  main table {
+    @apply w-full text-sm;
+  }
+  main thead {
+    @apply bg-slate-50 text-slate-500 dark:bg-slate-800/70 dark:text-slate-300;
+  }
+  main th {
+    @apply px-4 py-3 text-left text-[10px] font-semibold uppercase tracking-wider;
+  }
+  main td {
+    @apply border-t border-slate-100 px-4 py-3.5 text-xs dark:border-slate-800;
+  }
+  main tbody tr {
+    @apply transition-colors hover:bg-slate-50/80 dark:hover:bg-slate-800/40;
+  }
+  main .metric-value,
+  main .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (max-width: 640px) {
+  main h1 {
+    @apply text-2xl;
+  }
+  main .overflow-x-auto {
+    @apply max-w-full;
+  }
+}
