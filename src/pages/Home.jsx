@@ -75,6 +75,12 @@ export default function Home() {
   const attendanceRate = attendanceRows.length
     ? Math.round((attendanceRows.filter((item) => isAttendancePresent(item.status_c)).length / attendanceRows.length) * 100)
     : null;
+  const todayKey = [today.getFullYear(), String(today.getMonth() + 1).padStart(2, '0'), String(today.getDate()).padStart(2, '0')].join('-');
+  const todayAttendance = attendanceRows.filter((item) => String(item.date_c ?? '').slice(0, 10) === todayKey);
+  const todayAttendanceRate = todayAttendance.length
+    ? Math.round((todayAttendance.filter((item) => isAttendancePresent(item.status_c)).length / todayAttendance.length) * 100)
+    : null;
+  const activeGroups = (groups ?? []).filter((item) => String(item.status_c ?? 'activo').toLowerCase() !== 'inactivo').length;
   const numericGrades = gradeRows.map((item) => Number(item.score_c)).filter((value) => Number.isFinite(value));
   const averageGrade = numericGrades.length
     ? (numericGrades.reduce((sum, value) => sum + value, 0) / numericGrades.length).toFixed(1)
@@ -100,10 +106,10 @@ export default function Home() {
   }).slice(0, 5);
 
   const metrics = [
-    { label: 'Alumnos activos', value: loading ? '—' : activeStudents.toLocaleString('es-MX'), detail: 'Expedientes escolares', icon: GraduationCap, tone: 'bg-sky-50 text-sky-700 dark:bg-sky-950/40 dark:text-sky-300' },
-    { label: 'Docentes', value: loading ? '—' : (teachers?.length ?? 0).toLocaleString('es-MX'), detail: 'Personal académico', icon: Users, tone: 'bg-violet-50 text-violet-700 dark:bg-violet-950/40 dark:text-violet-300' },
-    { label: 'Grupos', value: loading ? '—' : (groups?.length ?? 0).toLocaleString('es-MX'), detail: 'Grupos registrados', icon: Layers3, tone: 'bg-amber-50 text-amber-700 dark:bg-amber-950/40 dark:text-amber-300' },
-    { label: 'Asistencia registrada', value: attendanceRate === null ? '—' : attendanceRate + '%', detail: attendanceRows.length ? attendanceRows.length + ' registros capturados' : 'Sin registros todavía', icon: ClipboardCheck, tone: 'bg-emerald-50 text-emerald-700 dark:bg-emerald-950/40 dark:text-emerald-300' },
+    { label: 'Total de alumnos', value: loading ? '—' : activeStudents.toLocaleString('es-MX'), detail: 'Estudiantes activos', icon: GraduationCap, tone: 'bg-sky-50 text-sky-700 dark:bg-sky-950/40 dark:text-sky-300' },
+    { label: 'Promedio general', value: averageGrade ?? '—', detail: numericGrades.length ? numericGrades.length + ' calificaciones' : 'Sin calificaciones', icon: BookOpen, tone: 'bg-violet-50 text-violet-700 dark:bg-violet-950/40 dark:text-violet-300' },
+    { label: 'Asistencia de hoy', value: todayAttendanceRate === null ? '—' : todayAttendanceRate + '%', detail: todayAttendance.length ? todayAttendance.length + ' registros de hoy' : 'Aún sin registros hoy', icon: ClipboardCheck, tone: 'bg-emerald-50 text-emerald-700 dark:bg-emerald-950/40 dark:text-emerald-300' },
+    { label: 'Grupos activos', value: loading ? '—' : activeGroups.toLocaleString('es-MX'), detail: 'Grupos en operación', icon: Layers3, tone: 'bg-amber-50 text-amber-700 dark:bg-amber-950/40 dark:text-amber-300' },
   ];
 
   const today = new Date();
